@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="一个用 GitHub Pages 部署的静态网站 Demo，展示零成本、自动化的网站托管方案。">
+    <meta property="og:title" content="GitHub Pages Demo">
+    <meta property="og:description" content="零成本、自动化的静态网站托管方案演示">
+    <title>GitHub Pages Demo · 我的第一个网站</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="bg-orbs" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+    </div>
+
+    <header class="site-header">
+        <nav class="nav container" aria-label="主导航">
+            <a class="brand" href="#top">
+                <span class="brand-mark">GH</span>
+                <span>Pages Demo</span>
+            </a>
+            <button class="theme-toggle" id="themeToggle" aria-label="切换深浅色主题" title="切换主题">
+                <span id="themeIcon">🌙</span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero container">
+            <span class="badge">✨ 由 GitHub Actions 自动部署</span>
+            <h1>你好，这里是<br><span class="gradient-text">我的第一个网站</span></h1>
+            <p class="hero-sub">这是一个部署在 GitHub Pages 上的静态网站 Demo。<br>无需服务器、无需付费，push 代码即自动上线。</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#features">看看它是怎么工作的 ↓</a>
+                <a class="btn btn-ghost" href="https://github.com/Bone000/gh-pages-demo" target="_blank" rel="noopener">查看源码 ↗</a>
+            </div>
+
+            <div class="stats" role="group" aria-label="网站数据">
+                <div class="stat"><strong id="visitorCount">—</strong><span>本地计数演示</span></div>
+                <div class="stat"><strong>0</strong><span>服务器成本</span></div>
+                <div class="stat"><strong>~60s</strong><span>部署耗时</span></div>
+            </div>
+        </section>
+
+        <section id="features" class="features container">
+            <h2 class="section-title">部署只需三步</h2>
+            <p class="section-lead">从空仓库到公开可访问，整个流程都在浏览器里完成。</p>
+            <div class="cards">
+                <article class="card">
+                    <div class="card-icon">📦</div>
+                    <h3>1 · 创建仓库</h3>
+                    <p>新建一个公开仓库，把 HTML / CSS / JS 放进去，这就是你的全部“后端”。</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon">⚙️</div>
+                    <h3>2 · 配置 Actions</h3>
+                    <p>在 <code>.github/workflows</code> 里加一个工作流文件，push 后自动构建并发布。</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon">🌐</div>
+                    <h3>3 · 开启 Pages</h3>
+                    <p>在 Settings → Pages 选择 GitHub Actions 作为来源，几分钟后即可访问。</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="cta container">
+            <div class="cta-box">
+                <h2>现在，轮到你了 🚀</h2>
+                <p>Fork 这个仓库，改成你自己的内容，push 之后就拥有属于自己的网站。</p>
+                <a class="btn btn-primary" href="https://github.com/new" target="_blank" rel="noopener">创建一个新的仓库 ↗</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>用 ❤️ 和 GitHub Pages 构建 · <span id="year"></span></p>
+            <p class="footer-sub">访问地址：<code>https://Bone000.github.io/gh-pages-demo/</code></p>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
